@@ -1,5 +1,5 @@
-CREATE DATABASE test_db;
-USE test_db;
+CREATE DATABASE user_db;
+USE user_db;
 
 CREATE TABLE users (
 id BIGINT PRIMARY KEY,
