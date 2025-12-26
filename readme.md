@@ -1,0 +1,9 @@
+CREATE DATABASE test_db;
+USE test_db;
+
+CREATE TABLE users (
+id BIGINT PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+email VARCHAR(100) UNIQUE NOT NULL,
+password VARCHAR(100)
+);
